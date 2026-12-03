@@ -9,13 +9,24 @@ profile:
   image: yanan_li.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <div style="font-family: Roboto, sans-serif; font-size: 0.9rem; font-weight: 300; line-height: 1.5; text-align: center;">
+    <div style="font-family: Roboto, sans-serif; font-size: 1.0rem; font-weight: 300; line-height: 1.5; text-align: center;">
       Urban Water<br>
       Toronto Metropolitan University<br>
       Toronto, Canada
     </div>
-    <div class="contact-icons" style="text-align: center; font-size: 1.4rem; margin-top: 10px;">
-      {% social_links %}
+    <div style="text-align: center; font-size: 1.5rem; margin-top: 12px;">
+      <a href="mailto:yanan.li@torontomu.ca" title="Email" style="margin: 0 5px;">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://scholar.google.com/citations?user=iVw1RxcAAAAJ" title="Google Scholar" target="_blank" rel="noopener noreferrer" style="margin: 0 5px;">
+        <i class="ai ai-google-scholar"></i>
+      </a>
+      <a href="https://orcid.org/0009-0001-0705-5085" title="ORCID" target="_blank" rel="noopener noreferrer" style="margin: 0 5px;">
+        <i class="ai ai-orcid"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/yanan-li-349396359/" title="LinkedIn" target="_blank" rel="noopener noreferrer" style="margin: 0 5px;">
+        <i class="fab fa-linkedin"></i>
+      </a>
     </div>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
