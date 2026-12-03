@@ -6,7 +6,7 @@ subtitle: Postdoctoral Research Fellow
 
 profile:
   align: right
-  image: Bio photo_Yanan Li.jpg
+  image: yanan_li.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
     <p>Urban Water</p>
