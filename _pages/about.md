@@ -9,9 +9,11 @@ profile:
   image: yanan_li.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Urban Water</p>
-    <p>Toronto Metropolitan University</p>
-    <p>Toronto, Canada</p>
+    <div style="font-family: Roboto, sans-serif; font-size: 1rem; font-weight: 300; line-height: 1.5; text-align: center;">
+      Urban Water<br>
+      Toronto Metropolitan University<br>
+      Toronto, Canada
+    </div>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
