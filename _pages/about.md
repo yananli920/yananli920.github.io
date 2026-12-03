@@ -10,8 +10,8 @@ profile:
   image_circular: true # crops the image to make it circular
   more_info: >
     <p>Urban Water</p>
-    <p>44 Gerrard Street E.</p>
-    <p>Toronto, ON Canada</p>
+    <p>Toronto Metropolitan University</p>
+    <p>Toronto, Canada</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
