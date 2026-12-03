@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://yananli920.github.io/al-folio/sitemap.xml
+Sitemap: https://yananli920.github.io/sitemap.xml
