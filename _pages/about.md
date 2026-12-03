@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: Postdoctoral Research Fellow
+subtitle: Postdoctoral Research Fellow | Toronto Metropolitan University
 
 profile:
   align: right
@@ -28,6 +28,7 @@ profile:
         <i class="fab fa-linkedin"></i>
       </a>
     </div>
+   
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -47,7 +48,9 @@ I am an analytical chemist with an interdisciplinary background spanning chemist
 
 I am particularly interested in bridging analytical innovation with real-world environmental and human health challenges. My broader research vision is to improve our understanding of complex chemical mixtures and contribute to the development of safer and more sustainable materials.
 
-I welcome interdisciplinary research collaborations and opportunities for knowledge exchange.
+<p style="margin-top: 15px; margin-bottom: 20px;">
+  For research collaborations, speaking engagements, and other academic inquiries, please reach out by <a href="mailto:yanan.li@torontomu.ca">email</a>.
+</p>
 
 <div markdown="1" style="display: flow-root; margin-top: 20px; padding: 15px 20px; background-color: #f5f5f5; border-radius: 6px;">
 
