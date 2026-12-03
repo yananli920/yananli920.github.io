@@ -9,13 +9,17 @@ profile:
   image: yanan_li.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <div style="font-family: Roboto, sans-serif; font-size: 1.1rem; font-weight: 300; line-height: 1.5; text-align: center; white-space: nowrap;">
+    <div style="font-family: Roboto, sans-serif; font-size: 0.9rem; font-weight: 300; line-height: 1.5; text-align: center;">
       Urban Water<br>
-      Toronto Metropolitan University
+      Toronto Metropolitan University<br>
+      Toronto, Canada
+    </div>
+    <div class="contact-icons" style="text-align: center; font-size: 1.4rem; margin-top: 10px;">
+      {% social_links %}
     </div>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # includes a list of news items
@@ -34,7 +38,7 @@ I am particularly interested in bridging analytical innovation with real-world e
 
 I welcome interdisciplinary research collaborations and opportunities for knowledge exchange.
 
-<div markdown="1" style="margin-top: 40px; padding: 20px 25px; background-color: #f5f5f5; border-radius: 6px;">
+<div markdown="1" style="display: flow-root; margin-top: 20px; padding: 15px 20px; background-color: #f5f5f5; border-radius: 6px;">
 
 ## Research Interests
 
