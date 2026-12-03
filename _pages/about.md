@@ -34,8 +34,14 @@ I am particularly interested in bridging analytical innovation with real-world e
 
 I welcome interdisciplinary research collaborations and opportunities for knowledge exchange.
 
+<div markdown="1" style="margin-top: 40px; padding: 20px 25px; background-color: #f5f5f5; border-radius: 6px;">
+
 ## Research Interests
 
 - **Analytical Innovation:** Advanced mass spectrometry, targeted, suspect and non-targeted chemical analysis, and analytical method development.
+
 - **Emerging Environmental Contaminants:** Microplastics, plastic-associated chemicals, PFAS, and their environmental occurrence, fate and transformation.
+
 - **Environmental and Human Exposure:** Contaminant release, exposure pathways, complex chemical mixtures and the assessment of chemical alternatives.
+
+</div>
