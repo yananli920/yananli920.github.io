@@ -7,7 +7,7 @@ subtitle: Postdoctoral Research Fellow
 profile:
   align: right
   image: Bio photo_Yanan Li.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: >
     <p>Urban Water</p>
     <p>44 Gerrard Street E.</p>
