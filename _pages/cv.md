@@ -1,12 +1,12 @@
-
 ---
 layout: page
 permalink: /cv/
 title: CV
-nav: true
+description: Academic background, research experience, and selected achievements.
 nav_order: 5
-description:
+nav: true
 ---
+
 
 <style>
 .cv-section {
