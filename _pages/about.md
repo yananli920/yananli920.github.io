@@ -15,16 +15,16 @@ profile:
       Toronto, Canada
     </div>
     <div style="text-align: center; font-size: 1.5rem; margin-top: 12px;">
-      <a href="mailto:yanan.li@torontomu.ca" title="Email" style="margin: 0 5px;">
+      <a href="mailto:yanan.li@torontomu.ca" title="Email" style="margin: 0 5px; color: var(--global-text-color);">
         <i class="fas fa-envelope"></i>
       </a>
-      <a href="https://scholar.google.com/citations?user=iVw1RxcAAAAJ" title="Google Scholar" target="_blank" rel="noopener noreferrer" style="margin: 0 5px;">
+      <a href="https://scholar.google.com/citations?user=iVw1RxcAAAAJ" title="Google Scholar" target="_blank" rel="noopener noreferrer" style="margin: 0 5px; color: #4285F4;">
         <i class="ai ai-google-scholar"></i>
       </a>
-      <a href="https://orcid.org/0009-0001-0705-5085" title="ORCID" target="_blank" rel="noopener noreferrer" style="margin: 0 5px;">
+      <a href="https://orcid.org/0009-0001-0705-5085" title="ORCID" target="_blank" rel="noopener noreferrer" style="margin: 0 5px; color: #A6CE39;">
         <i class="ai ai-orcid"></i>
       </a>
-      <a href="https://www.linkedin.com/in/yanan-li-349396359/" title="LinkedIn" target="_blank" rel="noopener noreferrer" style="margin: 0 5px;">
+      <a href="https://www.linkedin.com/in/yanan-li-349396359/" title="LinkedIn" target="_blank" rel="noopener noreferrer" style="margin: 0 5px; color: #0A66C2;">
         <i class="fab fa-linkedin"></i>
       </a>
     </div>
