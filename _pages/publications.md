@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /Publications/
-title: publications
+permalink: /publications/
+title: Publications
 description: Reconstructed from Google Scholar and verified with DOI.
 nav: true
 nav_order: 2
